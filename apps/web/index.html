@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Belbin Team Balance Compass</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="page">
+      <header class="hero card reveal delay-1">
+        <div class="hero-copy">
+          <p class="eyebrow">Belbin Role Balance</p>
+          <h1>Team Balance Compass</h1>
+          <p class="lead">A calm snapshot of how roles align today, and where balance can grow next.</p>
+          <div class="meta">
+            <div class="meta-item">
+              <span class="meta-label">Team</span>
+              <span id="team-name">-</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Members</span>
+              <span id="team-count">-</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Generated</span>
+              <span id="generated-at">-</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <p class="hero-quote">Balance is not a verdict. It is a map for the next conversation.</p>
+          <div class="hero-legend">
+            <span class="legend-dot strength"></span>
+            <span>Strengths anchor direction</span>
+          </div>
+          <div class="hero-legend">
+            <span class="legend-dot gap"></span>
+            <span>Gaps point to opportunity</span>
+          </div>
+        </div>
+      </header>
+
+      <section class="compass-section reveal delay-2">
+        <div class="compass-card card">
+          <div class="section-head">
+            <div>
+              <h2>Balance Compass</h2>
+              <p>See the shape of the team at a glance.</p>
+            </div>
+            <div class="tag">Snapshot</div>
+          </div>
+          <div class="compass-visual">
+            <svg viewBox="0 0 320 320" aria-hidden="true">
+              <defs>
+                <radialGradient id="radar-glow" cx="50%" cy="50%" r="60%">
+                  <stop offset="0%" stop-color="#0f7c8a" stop-opacity="0.2" />
+                  <stop offset="100%" stop-color="#0f7c8a" stop-opacity="0" />
+                </radialGradient>
+              </defs>
+              <circle cx="160" cy="160" r="120" fill="none" stroke="rgba(27,26,23,0.12)" stroke-width="1" />
+              <circle cx="160" cy="160" r="80" fill="none" stroke="rgba(27,26,23,0.12)" stroke-width="1" />
+              <circle cx="160" cy="160" r="40" fill="none" stroke="rgba(27,26,23,0.12)" stroke-width="1" />
+              <line x1="160" y1="20" x2="160" y2="300" stroke="rgba(27,26,23,0.12)" stroke-width="1" />
+              <line x1="20" y1="160" x2="300" y2="160" stroke="rgba(27,26,23,0.12)" stroke-width="1" />
+              <circle cx="160" cy="160" r="120" fill="url(#radar-glow)" opacity="0.6" />
+              <polygon id="radar-shape" fill="rgba(238,108,77,0.25)" stroke="rgba(238,108,77,0.8)" stroke-width="2" />
+              <g id="radar-points"></g>
+            </svg>
+            <ul class="role-points" id="role-points"></ul>
+          </div>
+        </div>
+
+        <div class="insight-column">
+          <div class="card insight-card">
+            <h3>Top Roles</h3>
+            <ul id="top-roles" class="pill-list"></ul>
+          </div>
+          <div class="card insight-card">
+            <h3>Growth Zones</h3>
+            <ul id="bottom-roles" class="pill-list"></ul>
+          </div>
+          <div class="card insight-card">
+            <h3>Balance Signals</h3>
+            <ul id="balance-flags" class="signal-list"></ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="card role-section reveal delay-3">
+        <div class="section-head">
+          <div>
+            <h2>Role Breakdown</h2>
+            <p>Team averages mapped to each role.</p>
+          </div>
+        </div>
+        <div class="role-grid" id="role-breakdown"></div>
+      </section>
+
+      <section class="action-section reveal delay-4">
+        <div class="section-head">
+          <div>
+            <h2>Next Actions</h2>
+            <p>Small moves that strengthen balance quickly.</p>
+          </div>
+          <button class="ghost-button" type="button">Share actions</button>
+        </div>
+        <div class="card-grid" id="action-cards"></div>
+      </section>
+
+      <section class="card report-section reveal delay-5">
+        <div class="section-head">
+          <div>
+            <h2>Report Snapshot</h2>
+            <p id="report-summary">-</p>
+          </div>
+          <button class="primary-button" type="button">Export PDF</button>
+        </div>
+        <div class="report-columns">
+          <div>
+            <h4>Highlights</h4>
+            <ul id="report-highlights"></ul>
+          </div>
+          <div>
+            <h4>Risks</h4>
+            <ul id="report-risks"></ul>
+          </div>
+          <div>
+            <h4>Next Steps</h4>
+            <ul id="report-next-steps"></ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="members-section reveal delay-6">
+        <div class="section-head">
+          <div>
+            <h2>Team Members</h2>
+            <p>See each member's strongest role signals.</p>
+          </div>
+        </div>
+        <div class="member-grid" id="member-list"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

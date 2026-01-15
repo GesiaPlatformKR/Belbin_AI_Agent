@@ -1,0 +1,46 @@
+{
+  "team": {
+    "team_id": "team_001",
+    "name": "Alpha",
+    "created_at": "2026-01-15T12:00:00Z",
+    "members": [
+      {
+        "member_id": "m1",
+        "name": "Jin",
+        "scores": {
+          "Plant": 80,
+          "Resource Investigator": 40,
+          "Coordinator": 60,
+          "Shaper": 70,
+          "Monitor Evaluator": 50,
+          "Teamworker": 50,
+          "Implementer": 60,
+          "Completer Finisher": 30,
+          "Specialist": 20
+        }
+      },
+      {
+        "member_id": "m2",
+        "name": "Sora",
+        "scores": {
+          "Plant": 60,
+          "Resource Investigator": 50,
+          "Coordinator": 60,
+          "Shaper": 60,
+          "Monitor Evaluator": 30,
+          "Teamworker": 60,
+          "Implementer": 40,
+          "Completer Finisher": 40,
+          "Specialist": 30
+        }
+      }
+    ]
+  },
+  "input": {
+    "input_id": "in_001",
+    "team_id": "team_001",
+    "source_type": "manual",
+    "raw_text": "Short summary of team roles",
+    "received_at": "2026-01-15T12:30:00Z"
+  }
+}

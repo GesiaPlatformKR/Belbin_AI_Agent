@@ -1,0 +1,54 @@
+{
+  "analysis": {
+    "analysis_id": "an_001",
+    "team_id": "team_001",
+    "input_id": "in_001",
+    "role_scores": {
+      "Plant": 70,
+      "Resource Investigator": 45,
+      "Coordinator": 60,
+      "Shaper": 65,
+      "Monitor Evaluator": 40,
+      "Teamworker": 55,
+      "Implementer": 50,
+      "Completer Finisher": 35,
+      "Specialist": 25
+    },
+    "top_roles": [
+      "Plant",
+      "Shaper"
+    ],
+    "bottom_roles": [
+      "Specialist",
+      "Completer Finisher"
+    ],
+    "balance_flags": [
+      "MISSING_ROLE:Specialist"
+    ],
+    "generated_at": "2026-01-15T12:40:00Z"
+  },
+  "report": {
+    "analysis_id": "an_001",
+    "title": "Team Role Snapshot",
+    "summary_text": "Top roles: Plant, Shaper. Gaps: Specialist, Completer Finisher.",
+    "highlights": [
+      "Plant: idea generator",
+      "Shaper: drives action, keeps momentum"
+    ],
+    "risks": [
+      "Missing role: Specialist"
+    ],
+    "next_steps": [
+      "Bring in or consult a domain expert for key work."
+    ],
+    "report_id": "rep_001"
+  },
+  "action_cards": [
+    {
+      "analysis_id": "an_001",
+      "title": "Bring in or consult a domain expert for key work.",
+      "status": "todo",
+      "card_id": "ac_001"
+    }
+  ]
+}
